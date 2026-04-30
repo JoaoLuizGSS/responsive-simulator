@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Device Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+        <header>
+            <h1>Responsive Test Pro</h1>
+            <p>Selecione o Viewport de teste:</p>
+        </header>
+
+        <div class="toolbar">
+            <button class="btn-tool" onclick="mudarTamanho('375px')">
+                <span>📱</span> Mobile
+            </button>
+            <button class="btn-tool" onclick="mudarTamanho('768px')">
+                <span>📟</span> Tablet
+            </button>
+            <button class="btn-tool" onclick="mudarTamanho('1200px')">
+                <span>💻</span> Desktop
+            </button>
+        </div>
+
+        <div class="viewport-container">
+            <div id="moldura">
+                <div class="browser-bar">
+                    <div class="dots"><span></span><span></span><span></span></div>
+                    <div class="url-bar">https://meu-projeto-dev.com</div>
+                </div>
+                
+                <iframe src="https://www.wikipedia.org" id="site-preview"></iframe>
+                
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
